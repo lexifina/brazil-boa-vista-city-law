@@ -7,7 +7,8 @@ SAPL keeps the Lei Orgânica (1992) as a "Texto Articulado" (TA 641) with one vi
 from <from>, and the act that gave it ("Dada por
 Emenda à Lei Orgânica nº ..."). Each view is one version, dated by its <from> day and credited to that act (the first
 to the Lei Orgânica itself). Each provision is one line: its label ("Art. 1º.", "§ 1º", "XV –") and its text; the
-notes SAPL keeps under a provision and any provision it marks as superseded ("desativado") are left out.
+notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), any provision it marks as superseded
+("desativado") and the amending act's own blocks it shows inside the text ("bloco_alteracao") are left out.
 """
 import argparse, html, json, re, sys
 from html.parser import HTMLParser
@@ -53,13 +54,17 @@ class TA(HTMLParser):
             return
         cls = (dict(attrs).get('class') or '').split()
         role = None
-        if tag == 'div' and 'dptt' in cls:
+        if tag == 'div' and 'bloco_alteracao' in cls:
+            role = 'skip'  # the amending act's own block, shown inside the text: not the Lei Orgânica's words
+        elif tag == 'div' and 'dptt' in cls:
             role = 'skip' if 'desativado' in cls else 'dptt'
             if role == 'dptt':
                 self.flush()
                 self.buf = []
         elif tag == 'div' and 'dn' in cls:
             role = 'skip'
+        elif tag == 'a' and 'nota-alteracao' in cls:
+            role = 'skip'  # SAPL's note "Inclusão feita pelo Art. 1º. - Emenda à Lei Orgânica nº ..."
         elif tag == 'a' and 'dpt-link' in cls:
             role = 'label'
         self.stack.append((tag, role))
@@ -132,8 +137,8 @@ DECISIONS = [
     'act) starts after the last view, it is the last version. Where SAPL starts a period without naming an amending '
     'act, the units that changed are left uncredited and committed as publisher commits, not guessed.',
     'Each provision is one line: its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; table rows are one line '
-    'each, cells separated by " | ". Notes SAPL keeps under a provision and provisions it marks as superseded are left '
-    'out.',
+    'each, cells separated by " | ". Notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), '
+    'provisions it marks as superseded and the amending acts own blocks it shows inside the text are left out.',
     'One file per Art.; headings stand above the first article under them; the "Ato das Disposições Orgânicas '
     'Transitórias", numbered from 1 again, is adt-*. "000-titulo" holds the preamble.',
 ]
@@ -142,11 +147,12 @@ AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources
 
 
 def law_key(label):
-    m = re.search(r'Emenda à Lei Orgânica nº\s*(\d+), de (\d{1,2}) de (\w+) de (\d{4})', label)
+    m = re.search(r'Emenda à Lei Orgânica nº\s*(\d+)(?:-([A-Za-z]))?, de (\d{1,2}) de (\w+) de (\d{4})', label)
     if not m:
         return None, None
-    d = f'{m.group(4)}-{MONTHS[m.group(3).lower()]:02d}-{int(m.group(2)):02d}'
-    return f'elo-{m.group(4)}-{int(m.group(1)):03d}', d
+    d = f'{m.group(5)}-{MONTHS[m.group(4).lower()]:02d}-{int(m.group(3)):02d}'
+    suffix = f'-{m.group(2).lower()}' if m.group(2) else ''  # "nº 5-A"
+    return f'elo-{m.group(5)}-{int(m.group(1)):03d}{suffix}', d
 
 
 def main():
@@ -159,6 +165,8 @@ def main():
         p = RAW / sha((BASE + m.group(0)).encode())
         if not p.exists():
             raise SystemExit(f'not fetched yet: {m.group(0)}')
+        if m.group(3) < m.group(2):
+            continue  # an empty period (ends the day before it starts), naming no act: SAPL bookkeeping, no version
         views.append((m.group(2), int(m.group(1)), m.group(0), p))
     views = sorted(set(views))
     # The text in force now ("Texto Atual") is the norma page itself: "Vigência a partir de <b>30 de Junho de 2025</b>"
