@@ -39,7 +39,7 @@ address that cannot exist; the committer is always Lexifina.
 
 ## Limits
 
-The history is SAPL's: a version is only as exact as the Câmara's structured text for that period. On 2 December 2009 SAPL starts a period without naming an amending act and rewrites 109 provisions (with Emenda à Lei Orgânica nº 15 of the same day naming no further change); those changes are committed uncredited, as the publisher's. The text is not the official version: only the Diário Oficial do Município is authoritative.
+The history is SAPL's: a version is only as exact as the Câmara's structured text for that period. On 2 December 2009 SAPL starts a period without naming an amending act and rewrites 107 provisions (with Emenda à Lei Orgânica nº 15 of the same day naming no further change); those changes are committed uncredited, as the publisher's. The text is not the official version: only the Diário Oficial do Município is authoritative.
 
 ## Licence
 
