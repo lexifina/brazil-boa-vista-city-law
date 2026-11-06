@@ -11,6 +11,7 @@ This file is written by the build on 2026-11-06, the day the source data was ret
 | Câmara Municipal de Boa Vista, SAPL: records of the municipal laws and their PDFs (newest first) | <https://sapl.boavista.rr.leg.br/norma/pesquisar> | 2026-11-05 | Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: "Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative. |
 | Câmara Municipal de Boa Vista, SAPL: records of the municipal laws and their PDFs (newest first) | <https://sapl.boavista.rr.leg.br/norma/pesquisar> | 2026-11-06 | Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: "Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative. |
 | Câmara Municipal de Boa Vista, SAPL: records of the municipal laws and their PDFs (newest first) | <https://sapl.boavista.rr.leg.br/norma/pesquisar> | 2026-11-06 | Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: "Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative. |
+| Câmara Municipal de Boa Vista, SAPL: records of the municipal laws and their PDFs (newest first) | <https://sapl.boavista.rr.leg.br/norma/pesquisar> | 2026-11-06 | Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: "Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative. |
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
@@ -24,20 +25,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `lei-2024-02522` | Lei nº 2.522, de 2 de janeiro de 2024 | 1 | 2024-01-11 to 2024-01-11 |
 | `lei-2024-02521` | Lei nº 2.521, de 2 de janeiro de 2024 | 1 | 2024-01-11 to 2024-01-11 |
 | `lei-2023-02492` | Lei nº 2.492, de 23 de outubro de 2023 | 1 | 2023-11-07 to 2023-11-07 |
+| `lei-2023-02444` | Lei nº 2.444, de 3 de agosto de 2023 | 1 | 2023-08-09 to 2023-08-09 |
 
-The build made 28 commits:
+The build made 29 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 6 | first version of an act |
+| 7 | first version of an act |
 | 21 | one law on its in-force day |
 | 1 | changes no amendment note explains, credited to the publisher |
 
 Other counts:
 - 0 commits on the branch `futuro`: laws not yet in force on 2026-11-06.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 31 laws in the record.
-- 57 tags.
+- 32 laws in the record.
+- 59 tags.
 
 ## Dates
 
@@ -49,7 +51,7 @@ When a law gives no date of its own, the default rule applies: The Lei Orgânica
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `f48ab329ced140a86266a6f7ad4f2c1d45550c87424aeea914f8f13715bca01b` (476689 bytes).
+- Corpus: sha256 `0e6016e83640d64bc7915030cd88395487f57d9fcc98d677058f9ce0c191af55` (485487 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `35388bee5aa05369f7da68f5a8fa015ea8d442b8`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
 - Python 3.14.4; git version 2.53.0.
 
@@ -65,6 +67,9 @@ No second build of this corpus has been compared yet.
 - When the text SAPL shows as in force now (the norma page, with its "Vigência a partir de" day and "Dada por" act) starts after the last view, it is the last version. Where SAPL starts a period without naming an amending act, the units that changed are left uncredited and committed as publisher commits, not guessed.
 - Each provision is one line: its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; table rows are one line each, cells separated by " | ". Notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), provisions it marks as superseded and the amending acts own blocks it shows inside the text are left out.
 - One file per Art.; headings stand above the first article under them; the "Ato das Disposições Orgânicas Transitórias", numbered from 1 again, is adt-*. "000-titulo" holds the preamble.
+- Each municipal law ("Lei" and "Lei Complementar") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.
+- Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).
+- The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in ".", ";" or ":". One file per Art.; "000-titulo" holds what comes before the first article.
 - Each municipal law ("Lei" and "Lei Complementar") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.
 - Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).
 - The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in ".", ";" or ":". One file per Art.; "000-titulo" holds what comes before the first article.
