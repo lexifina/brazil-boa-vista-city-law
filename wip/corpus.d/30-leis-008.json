@@ -1,0 +1,179 @@
+{
+ "country": {
+  "code": "BR-RR-BOA-VISTA",
+  "name": "Boa Vista",
+  "slug": "brazil-boa-vista-city",
+  "lang": "pt",
+  "tz": "America/Boa_Vista",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Boa Vista (SAPL)",
+   "email": "sapl@boavista.rr.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Boa Vista, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.boavista.rr.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Boa Vista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.boavista.rr.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-02522": {
+   "label": "Lei nº 2.522, de 2 de janeiro de 2024",
+   "title": "INSTITUI A PRESENÇA DO FONOAUDIÓLOGO NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL NO ÂMBITO DO MUNICÍPIO DE BOA VISTA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-01-02",
+   "published": "2024-01-11",
+   "url": "https://sapl.boavista.rr.leg.br/norma/4177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-02521": {
+   "label": "Lei nº 2.521, de 2 de janeiro de 2024",
+   "title": "INSTITUI O PROTOCOLO DE ACOMPANHAMENTO E INVESTIGAÇÃO DAS CRIANÇAS E ADOLESCENTES, QUE APRESENTEM ATITUDES CARACTERÍSTICAS DE VIVÊNCIA DE VIOLÊNCIA DOMÉSTICA NA REDE MUNICIPAL DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-01-02",
+   "published": "2024-01-11",
+   "url": "https://sapl.boavista.rr.leg.br/norma/4178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-02522",
+   "short": "Lei 2522/2024",
+   "title": "Lei nº 2.522, de 2 de janeiro de 2024",
+   "url": "https://sapl.boavista.rr.leg.br/norma/4177",
+   "first_law": "lei-2024-02522",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-11",
+     "source_url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2024/4177/lei-2522-2023.pdf",
+     "sha256": "7b9e7379f24d972423b431fe5b2f27a9121fee90efa5e77e6ecdb4b99979cdf9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL N.º 2.522, DE 02 DE JANEIRO DE 2024.\nINSTITUI A PRESENÇA DO FONOAUDIÓLOGO NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL NO ÂMBITO DO MUNICÍPIO DE BOA VISTA E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE BOA VIS-TA, faço saber que, o Prefeito do Município de Boa Vista, sancionou tacitamente e eu promulgo a seguinte:\nLEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a Política de Desenvolvimen-to de Consciência Fonológica na Alfabetização na rede mu-nicipal de ensino no âmbito do Município de Boa Vista/RR.\nParágrafo único. Considera-se consciência fonológi-ca a capacidade de perceber, segmentar e manipular sons e sílabas da fala, que são considerados processos fundamen-tais para a alfabetização.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Política instituída por esta Lei contará com a participação de fonoaudiólogos, que auxiliarão os proﬁ s-sionais da educação e os estudantes em diversas etapas da aprendizagem, podendo atuar em âmbito de orientação, capacitação e assessoria na Educação Infantil e no Ensino Fundamental.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - As escolas da rede municipal de ensino adotarão medidas de caráter preventivo e remediativo sob a orientação do fonoaudiólogo, a ﬁ m de que os alunos em processo de alfabetização desenvolvam plenamente a cons-ciência fonológica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Sempre que for veriﬁ cada pelo fonoaudi-ólogo a possível ocorrência de distúrbio que comprometa as habilidades fonológicas de determinado estudante, sua família será devidamente comunicada e encaminhada para diagnóstico e, caso necessário, para tratamento na rede pú-blica de saúde.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - As despesas decorrentes da execução desta Lei correrão por conta de dotação orçamentária própria.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Essa Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Revogam-se as disposições em contrário.\nBoa Vista - RR, 02 de janeiro de 2024.\nGenilson Costa e Silva Presidente da Câmara Municipal de Boa Vista CÂMARA MUNICIPAL DE BOA VISTA SECRETARIA GERAL LEGISLATIVA LEI MUNICIPAL N.º 2.523, DE 02 DE JANEIRO DE 2024.\nA INSTITUIÇÃO DA POLÍTICA PÚBLICA DE CONS-CIENTIZAÇÃO E RECUPERAÇÃO DOS RIBEIRÕES, RIACHOS, IGARAPÉS E CÓRREGOS DO MUNICÍ-PIO DE BOA VISTA, E DÁ OUTRAS PROVIDÊN-CIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE BOA VIS-TA, faço saber que, o Prefeito do Município de Boa Vista, sancionou tacitamente e eu promulgo a seguinte:\nLEI:\nArt. 1º - Fica instituída a Política Pública de Cons-cientização e Recuperação dos Ribeirões, Riachos, igarapés e Córregos do Município de Boa Vista - RR.\nArt. 2º - A ação governamental de que trata o art.\n1.º desta Lei tem como objetivo a execução de estratégicas efetivas que beneﬁ ciem os recursos hídricos, com a cons-cientização e sensibilização da população em geral, bem como a prevenção e o combate a qualquer tipo de degrada-ção das águas urbanas no Munícipio de Boa Vista - RR.\nArt. 3º -As ações direcionadas à conscientização e sensibilização da população serão promovidas pelo Poder Executivo, que poderá celebrar parcerias com entidades pú-blicas ou privadas para esse ﬁ m.\nArt. 4º - Sem prejuízo de outras ações e atividades conexas, as ações da política pública de que trata esta Lei promoverão:\nI - a realização periódica de vistorias nos ribeirões e córregos para mapear possíveis situações de erosões, siste-mas de drenagem daniﬁ cados, lançamentos de esgotos e de resíduos irregulares e a existência de áreas de preservação permanente degradadas;\nII - a realização periódica de coletas de amostras para a avaliação da qualidade da água em diversos pontos, bem como o levantamento e o gerenciamento dos pontos e informações apuradas;\nIII - após as vistorias e coletas, a realização do le-vantamento e do gerenciamento dos pontos e informações apuradas, bem como a identiﬁ cação das melhorias que pre-cisam ser feitas;\nIV - o envolvimento das empresas, das unidades educacionais e da comunidade em torno dos ribeirões e cór-regos, orientando-os sobre o descarte irregular de resíduos e de outros materiais nesses locais e convidando-os para mutirões de limpeza;\nV - a realização de ações educativas e eventos pú-blicos de conscientização e sensibilização para levar ao co-nhecimento da população informações a esse respeito.\nArt. 5º - As despesas decorrentes da execução da presente Lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.\nArt. 6º - Esta Lei entra em vigar na data de sua pu-blicação.\nBoa Vista - RR, 02 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.522, de 2 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-02521",
+   "short": "Lei 2521/2024",
+   "title": "Lei nº 2.521, de 2 de janeiro de 2024",
+   "url": "https://sapl.boavista.rr.leg.br/norma/4178",
+   "first_law": "lei-2024-02521",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-11",
+     "source_url": "https://sapl.boavista.rr.leg.br/media/sapl/public/normajuridica/2024/4178/lei-2521-2023.pdf",
+     "sha256": "a4d01fb409541fbdc775e9a8d377f3cc63a868d22a2f893c362b18302181dfe7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI MUNICIPAL N.º 2.521, DE 02 DE JANEIRO DE 2024.\nINSTITUI O PROTOCOLO DE ACOMPANHA-MENTO E INVESTIGAÇÃO DAS CRIANÇAS E ADOLESCENTES QUE APRESENTEM ATITUDES CARACTERÍSTICAS DE VIVÊNCIA DE VIOLÊNCIA DOMÉSTICA NA REDE MUNICIPAL DE ENSINO, E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE BOA VIS-TA, faço saber que, o Prefeito do Município de Boa Vista, sancionou tacitamente e eu promulgo a seguinte:\nLEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito do município de Boa Vista por meio da Secretaria Municipal de Educação, a implantação do Protocolo de Acompanhamento e Inves-tigação - PAI de crianças e adolescentes que demonstrem comportamentos condizentes com o convívio em ambiente de violência doméstica.\n§1º - A violência doméstica elencada no caput deste artigo conﬁ gura-se em agressões que causem lesões físicas, sexuais ou psicológicas, praticada por qualquer pessoa da família ou que frequente o ambiente familiar do aluno.\n§2º - Para ﬁ ns desta Lei, entende-se por acompa-nhamento e averiguação dos possíveis convívios com violên-cia doméstica o monitoramento, desvio de comportamento da criança e adolescente, pelo corpo psicopedagógico da instituição escolar em que o aluno esteja matriculado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O corpo psicopedagógico, da Instituição de Ensino a que o aluno esteja vinculado, deverão identiﬁ car sinais que possam indicar que a criança ou adolescente es-teja vivenciando os atos de violência doméstica, dentre os quais:\nI - baixo rendimento escolar;\nII - comportamento violento;\nIII - comportamento de introspecção e/ou medo;\nIV - tristeza e/ou choro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Uma vez constatada a convivência em ambiente de violência doméstica, comprovada através do acompanhamento da criança ou do adolescente, a institui-ção de ensino deverá notiﬁ car o Conselho Tutelar, o Ministé-rio Público, o Juiz da Vara da Infância e Juventude ou qual-quer outro órgão competente para resguardar os menores envolvidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Quando se tratar de estudantes adolescen-tes que possuem relacionamentos afetivos, residindo ou não com o parceiro, que apresentem características de estarem vivenciando um namoro abusivo com violência física, psico-lógica, sexual, patrimonial e/ou moral, a situação deve ser comunicada à família e notiﬁ cada ao órgão competente, nos casos que lhe digam respeito.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Será garantido o sigilo no que tange às informações sobre violência recebidas das crianças ou ado-lescentes e de suas famílias, quando for cabível e recomen-dado.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A presente Lei entrará em vigor na data da sua publicação.\nBoa Vista - RR, 02 de janeiro de 2024.\nGenilson Costa e Silva Presidente da Câmara Municipal de Boa Vista CÂMARA MUNICIPAL DE BOA VISTA SECRETARIA GERAL LEGISLATIVA LEI MUNICIPAL N.º 2.522, DE 02 DE JANEIRO DE 2024.\nINSTITUI A PRESENÇA DO FONOAUDIÓLOGO NAS ESCOLAS DA REDE PÚBLICA MUNICIPAL NO ÂMBITO DO MUNICÍPIO DE BOA VISTA E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE BOA VIS-TA, faço saber que, o Prefeito do Município de Boa Vista, sancionou tacitamente e eu promulgo a seguinte:\nLEI:\nArt. 1º - Fica instituída a Política de Desenvolvimen-to de Consciência Fonológica na Alfabetização na rede mu-nicipal de ensino no âmbito do Município de Boa Vista/RR.\nParágrafo único. Considera-se consciência fonológi-ca a capacidade de perceber, segmentar e manipular sons e sílabas da fala, que são considerados processos fundamen-tais para a alfabetização.\nArt. 2º - A Política instituída por esta Lei contará com a participação de fonoaudiólogos, que auxiliarão os proﬁ s-sionais da educação e os estudantes em diversas etapas da aprendizagem, podendo atuar em âmbito de orientação, capacitação e assessoria na Educação Infantil e no Ensino Fundamental.\nArt. 3º - As escolas da rede municipal de ensino adotarão medidas de caráter preventivo e remediativo sob a orientação do fonoaudiólogo, a ﬁ m de que os alunos em processo de alfabetização desenvolvam plenamente a cons-ciência fonológica.\nArt. 4º - Sempre que for veriﬁ cada pelo fonoaudi-ólogo a possível ocorrência de distúrbio que comprometa as habilidades fonológicas de determinado estudante, sua família será devidamente comunicada e encaminhada para diagnóstico e, caso necessário, para tratamento na rede pú-blica de saúde.\nArt. 5º - As despesas decorrentes da execução desta Lei correrão por conta de dotação orçamentária própria.\nArt. 6º - Essa Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Revogam-se as disposições em contrário.\nBoa Vista - RR, 02 de janeiro de 2024.\nGenilson Costa e Silva Presidente da Câmara Municipal de Boa Vista CÂMARA MUNICIPAL DE BOA VISTA SECRETARIA GERAL LEGISLATIVA LEI MUNICIPAL N.º 2.523, DE 02 DE JANEIRO DE 2024.\nA INSTITUIÇÃO DA POLÍTICA PÚBLICA DE CONS-CIENTIZAÇÃO E RECUPERAÇÃO DOS RIBEIRÕES, RIACHOS, IGARAPÉS E CÓRREGOS DO MUNICÍ-PIO DE BOA VISTA, E DÁ OUTRAS PROVIDÊN-CIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE BOA VIS-TA, faço saber que, o Prefeito do Município de Boa Vista, sancionou tacitamente e eu promulgo a seguinte:\nLEI:\nArt. 1º - Fica instituída a Política Pública de Cons-cientização e Recuperação dos Ribeirões, Riachos, igarapés e Córregos do Município de Boa Vista - RR.\nArt. 2º - A ação governamental de que trata o art.\n1.º desta Lei tem como objetivo a execução de estratégicas efetivas que beneﬁ ciem os recursos hídricos, com a cons-cientização e sensibilização da população em geral, bem como a prevenção e o combate a qualquer tipo de degrada-ção das águas urbanas no Munícipio de Boa Vista - RR.\nArt. 3º -As ações direcionadas à conscientização e sensibilização da população serão promovidas pelo Poder Executivo, que poderá celebrar parcerias com entidades pú-blicas ou privadas para esse ﬁ m.\nArt. 4º - Sem prejuízo de outras ações e atividades conexas, as ações da política pública de que trata esta Lei promoverão:\nI - a realização periódica de vistorias nos ribeirões e córregos para mapear possíveis situações de erosões, siste-mas de drenagem daniﬁ cados, lançamentos de esgotos e de resíduos irregulares e a existência de áreas de preservação permanente degradadas;\nII - a realização periódica de coletas de amostras para a avaliação da qualidade da água em diversos pontos, bem como o levantamento e o gerenciamento dos pontos e informações apuradas;\nIII - após as vistorias e coletas, a realização do le-vantamento e do gerenciamento dos pontos e informações apuradas, bem como a identiﬁ cação das melhorias que pre-cisam ser feitas;\nIV - o envolvimento das empresas, das unidades educacionais e da comunidade em torno dos ribeirões e cór-regos, orientando-os sobre o descarte irregular de resíduos e de outros materiais nesses locais e convidando-os para mutirões de limpeza;\nV - a realização de ações educativas e eventos pú-blicos de conscientização e sensibilização para levar ao co-nhecimento da população informações a esse respeito.\nArt. 5º - As despesas decorrentes da execução da presente Lei correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.\nArt. 6º - Esta Lei entra em vigar na data de sua pu-blicação.\nBoa Vista - RR, 02 de janeiro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.521, de 2 de janeiro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
