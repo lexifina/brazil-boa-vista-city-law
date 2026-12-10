@@ -24,7 +24,7 @@ The first version is the Lei Orgânica of 11 July 1992 as SAPL gives it in force
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 Each SAPL view becomes one file per Art.; each provision is one line, its label ("Art. 1º.", "§ 1º", "XV –") followed by its text; headings stand above the first article under them; `000-titulo.md` holds the preamble. The notes SAPL keeps under a provision or links into it ("Inclusão feita pelo ..."), provisions it marks as superseded and the amending acts' own blocks it shows inside the text are left out. Table rows are one line each, cells separated by ` | `.
 
